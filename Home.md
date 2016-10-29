@@ -10,3 +10,5 @@ For contributing to this repository/wiki!
 *Feel free to add any others who have worked/contributed to this project.
 
 More content will be added/imported **soon**.
+
+You will all be pleased.
